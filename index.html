@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guia Prático do Baterista · Willer Ferreira</title>
+<meta name="description" content="E-book de 60 páginas com links para 20 vídeos: coordenação, grooves, viradas, ritmos, partitura, cajón e o groove de 5 clássicos.">
+<meta name="theme-color" content="#0F0F0F">
+<link rel="canonical" href="https://guiadobaterista.willerferreira.com.br/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://guiadobaterista.willerferreira.com.br/"><meta property="og:title" content="Guia Prático do Baterista · Willer Ferreira"><meta property="og:description" content="E-book de 60 páginas com links para 20 vídeos: coordenação, grooves, viradas, ritmos, partitura, cajón e o groove de 5 clássicos.">
+<meta property="og:image" content="https://guiadobaterista.willerferreira.com.br/assets/compartilhar.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F0F0F'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='900' font-size='26' text-anchor='middle' fill='%23CEAA6C'%3EWF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:#0F0F0F;color:#F5F5F5;font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-weight:500;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid #F2DA9C;outline-offset:3px}
+.g{background:linear-gradient(120deg,#967038,#CEAA6C 45%,#F2DA9C 70%,#CEAA6C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gb{background:linear-gradient(120deg,#967038,#CEAA6C 45%,#F2DA9C 70%,#CEAA6C)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px;margin:0 auto}
+.muted{color:rgba(245,245,245,.75)}
+
+/* botão */
+.btn{display:inline-block;border-radius:99px;padding:21px 44px;font-weight:800;font-size:18px;line-height:1.25;color:#0F0F0F;text-decoration:none;text-align:center;box-shadow:0 0 40px rgba(242,218,156,.3);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 56px rgba(242,218,156,.45)}
+.btn-row{text-align:center;padding:10px 0 0}
+
+/* topo */
+.hero{position:relative;min-height:760px;overflow:hidden}
+.hero .foto{position:absolute;right:0;top:0;bottom:0;width:62%;background:url("assets/bateria-palco-pb.webp") center 72%/cover no-repeat;filter:brightness(.8) contrast(1.05)}
+.hero .fade{position:absolute;inset:0;background:linear-gradient(90deg,#0F0F0F 38%,rgba(15,15,15,.85) 52%,rgba(15,15,15,.25) 78%,rgba(15,15,15,.55)),linear-gradient(0deg,#0F0F0F 2%,transparent 30%)}
+.hero .luz{position:absolute;right:8%;top:-200px;width:700px;height:600px;background:radial-gradient(ellipse,rgba(242,218,156,.22),transparent 65%)}
+.hero .in{position:relative;padding-top:40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:5px}
+.top span:last-child{color:#CEAA6C}
+.htext{max-width:620px;padding:100px 0 90px}
+.eyebrow{display:flex;align-items:center;gap:16px;font-size:13px;font-weight:800;letter-spacing:4px;color:#F2DA9C;margin-bottom:26px;text-transform:uppercase}
+.eyebrow svg{flex:none}
+h1{font-weight:900;font-size:52px;line-height:1.07;letter-spacing:-1px;margin-bottom:24px}
+.sub{font-size:21px;line-height:1.5;font-weight:500;color:rgba(245,245,245,.78);margin-bottom:38px}
+
+/* seções */
+.sec{padding-top:90px;padding-bottom:80px}
+h2{font-weight:900;font-size:42px;line-height:1.15;text-align:center;margin-bottom:46px}
+p+p{margin-top:16px}
+.lead{font-size:19px}
+
+/* bloco 3 · lista de marcar */
+.checks{list-style:none;display:grid;gap:14px;margin-bottom:30px}
+.checks label{display:flex;gap:16px;align-items:flex-start;cursor:pointer;border:1px solid rgba(206,170,108,.25);background:linear-gradient(180deg,rgba(245,245,245,.05),rgba(245,245,245,.01));border-radius:18px;padding:20px 22px;font-size:18px;font-weight:600;transition:border-color .2s}
+.checks input{position:absolute;opacity:0;width:1px;height:1px}
+.checks .box{flex:none;width:26px;height:26px;margin-top:1px;border-radius:8px;border:2px solid #CEAA6C;display:flex;align-items:center;justify-content:center}
+.checks .box:after{content:"";width:7px;height:13px;border:solid #0F0F0F;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px);opacity:0}
+.checks input:checked+.box{background:linear-gradient(120deg,#967038,#CEAA6C 45%,#F2DA9C)}
+.checks input:checked+.box:after{opacity:1}
+.checks input:checked~span:last-child{color:#F5F5F5}
+.checks input:focus-visible+.box{outline:2px solid #F2DA9C;outline-offset:3px}
+.checks label:has(input:checked){border-color:rgba(242,218,156,.6)}
+.fecho{text-align:center;font-size:19px;font-weight:700}
+
+/* cartões */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{border:1px solid rgba(206,170,108,.25);background:linear-gradient(180deg,rgba(245,245,245,.05),rgba(245,245,245,.01));border-radius:22px;padding:34px 30px}
+.card .n{display:block;font-weight:900;font-size:40px;line-height:1;margin-bottom:20px}
+.card h3{font-weight:800;font-size:21px;margin-bottom:10px}
+.card p{font-size:16px;line-height:1.55;color:rgba(245,245,245,.72)}
+.depois{margin-top:40px;text-align:center;font-size:18px}
+
+/* bloco 6 · o que recebe */
+.recebe{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.recebe li{border:1px solid rgba(206,170,108,.25);background:linear-gradient(180deg,rgba(245,245,245,.05),rgba(245,245,245,.01));border-radius:20px;padding:26px 26px;font-size:17px;color:rgba(245,245,245,.75)}
+.recebe b{display:block;color:#F5F5F5;font-weight:800;font-size:19px;margin-bottom:6px}
+
+/* bloco 8 · quem ensina */
+.autor{display:grid;grid-template-columns:320px 1fr;gap:54px;align-items:center}
+.foto-autor{position:relative}
+.fa-in{overflow:hidden;border-radius:22px;border:1px solid rgba(206,170,108,.45);box-shadow:0 30px 60px rgba(0,0,0,.6);aspect-ratio:4/5}
+.foto-autor img{display:block;width:100%;height:100%;object-fit:cover;object-position:44% 62%;transform:scale(1.45);transform-origin:44% 40%}
+.foto-autor .selo{position:absolute;right:-26px;bottom:-26px;width:116px;background:#0F0F0F radial-gradient(circle at 50% 30%,rgba(242,218,156,.14),transparent 70%)}
+.foto-autor .selo b{font-size:36px}.foto-autor .selo small{font-size:9px;letter-spacing:2px}
+.selo{aspect-ratio:1;border-radius:50%;border:1px solid rgba(242,218,156,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 50% 30%,rgba(242,218,156,.12),transparent 70%)}
+.selo b{font-weight:900;font-size:56px;line-height:1}
+.selo small{margin-top:6px;font-size:11px;font-weight:800;letter-spacing:3px;color:#F2DA9C}
+.autor h2{text-align:left;margin-bottom:22px}
+.autor p{font-size:18px}
+
+/* bloco 9 · preço */
+.pricewrap{position:relative;padding:90px 0 110px;overflow:hidden}
+.pricewrap .foto2{position:absolute;inset:0;background:url("assets/bateria-palco-pb.webp") center 60%/cover;opacity:.2}
+.pricewrap .fade2{position:absolute;inset:0;background:linear-gradient(180deg,#0F0F0F,rgba(15,15,15,.6) 40%,rgba(15,15,15,.6) 60%,#0F0F0F)}
+.price{position:relative;margin:0 auto;max-width:600px;text-align:center;border-radius:28px;padding:50px 36px;border:1px solid rgba(242,218,156,.45);background:rgba(15,15,15,.78)}
+.price h2{font-size:30px;margin-bottom:22px}
+.de{font-size:18px;color:rgba(245,245,245,.55)}
+.por{font-size:17px;font-weight:600;color:rgba(245,245,245,.75);margin-top:4px}
+.por strong{display:block;font-weight:900;font-size:74px;line-height:1.1;letter-spacing:-1px}
+.por em{font-style:normal}
+.lanche{margin:18px 0 30px;font-size:16px;color:rgba(245,245,245,.75)}
+
+/* garantia, depois da compra, perguntas */
+.box-dourado{border:1px solid rgba(206,170,108,.35);border-radius:24px;padding:44px 40px;background:linear-gradient(180deg,rgba(245,245,245,.05),rgba(245,245,245,.01));text-align:center}
+.box-dourado .dias{display:block;font-weight:900;font-size:64px;line-height:1;margin-bottom:10px}
+.box-dourado h2{margin-bottom:18px}
+.box-dourado p{font-size:18px}
+.passos{list-style:none;display:grid;gap:16px;counter-reset:p}
+.passos li{counter-increment:p;display:flex;gap:20px;align-items:flex-start;font-size:18px}
+.passos li:before{content:"0" counter(p);flex:none;font-weight:900;font-size:30px;line-height:1.1;background:linear-gradient(120deg,#967038,#CEAA6C 45%,#F2DA9C 70%,#CEAA6C);-webkit-background-clip:text;background-clip:text;color:transparent;min-width:44px}
+.faq{display:grid;gap:12px}
+.faq details{border:1px solid rgba(206,170,108,.25);border-radius:18px;background:linear-gradient(180deg,rgba(245,245,245,.04),rgba(245,245,245,.01))}
+.faq summary{list-style:none;cursor:pointer;padding:20px 56px 20px 24px;font-weight:800;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:24px;top:50%;transform:translateY(-50%);font-weight:700;font-size:26px;color:#CEAA6C}
+.faq details[open] summary:after{content:"\2013"}
+.faq details p{padding:0 24px 22px;font-size:17px}
+
+/* fim */
+.fim{position:relative;padding:100px 0 110px;text-align:center;overflow:hidden}
+.fim .luz{position:absolute;left:50%;top:-140px;transform:translateX(-50%);width:760px;max-width:120%;height:460px;background:radial-gradient(ellipse,rgba(242,218,156,.16),transparent 65%)}
+.fim p{position:relative;font-weight:900;font-size:34px;line-height:1.2;margin-bottom:36px}
+.fim .btn{position:relative}
+footer{border-top:1px solid rgba(206,170,108,.15);padding:28px 0 40px;text-align:center;font-size:13px;color:rgba(245,245,245,.5)}
+
+
+/* só desta página */
+.centro{text-align:center}.forte{color:#F5F5F5;font-weight:800}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:64px;align-items:center;padding:56px 0 80px}
+.htext{padding:0;max-width:640px}h1{font-size:48px;text-wrap:balance}h2{text-wrap:balance}
+.hcapa{display:block;width:100%;height:auto;border-radius:10px;border:1px solid rgba(242,218,156,.4);box-shadow:0 30px 70px #000,0 0 70px rgba(242,218,156,.18)}
+.sub{margin-bottom:26px}.hpreco{display:flex;align-items:center;gap:16px;margin-bottom:22px;font-weight:700}
+.hpreco b{font-weight:900;font-size:46px;line-height:1;white-space:nowrap}.hnota{margin-top:18px;font-weight:600;color:rgba(245,245,245,.78)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding-top:30px;padding-bottom:30px;border-top:1px solid rgba(206,170,108,.25);border-bottom:1px solid rgba(206,170,108,.25)}
+.nums p{margin:0;font-size:17px}.nums b{color:#F2DA9C;font-weight:800}
+.palco{position:relative;padding:90px 0;overflow:hidden}.palco .wrap{position:relative}
+.palco .foto2{position:absolute;inset:0;background:url("assets/bateria-palco-pb.webp") center 60%/cover;opacity:.24}
+.palco .fade2{position:absolute;inset:0;background:linear-gradient(180deg,#0F0F0F,rgba(15,15,15,.55) 30%,rgba(15,15,15,.55) 70%,#0F0F0F)}
+.musicas{list-style:none;margin:34px 0 22px}.musicas li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 4px;border-bottom:1px solid rgba(206,170,108,.35)}
+.musicas b{font-weight:900;font-size:30px;line-height:1.15}.musicas span{color:#F2DA9C;font-weight:700;text-align:right}
+.aviso{text-align:center;font-size:16px;font-weight:600;color:rgba(245,245,245,.8);margin-bottom:26px}.palco .btn-row{padding-top:34px}
+.recebe .cajon{grid-column:1/-1;border-color:#CEAA6C}.recebe b{color:#F2DA9C;font-size:21px}.recebe em{display:block;font-style:normal;font-weight:600;color:#F5F5F5;margin-top:10px}
+.autor .fa-in{margin:0}.price .por>span{display:block;font-size:20px;font-weight:800;color:#F5F5F5}.price .depois{margin:12px 0 28px;font-size:17px}
+.price .lanche{margin:0 0 20px}.gar{margin-top:28px;font-size:16px;color:rgba(245,245,245,.82)}
+.fim .assina{font-size:20px;font-weight:800;margin:34px 0 0;color:#F2DA9C}
+p,li,.hnota{text-wrap:pretty}.hnota,.fecho,.centro p,p.centro{text-wrap:balance}
+.semPromo .promo{display:none!important}
+.deps{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.deps figure{display:flex;flex-direction:column;justify-content:space-between;gap:22px;border:1px solid rgba(206,170,108,.35);border-radius:20px;padding:30px;background:linear-gradient(180deg,rgba(245,245,245,.05),rgba(245,245,245,.01))}
+.deps blockquote{font-size:19px;font-weight:600;line-height:1.5}.deps figcaption{font-size:15px;color:rgba(245,245,245,.7)}.deps figcaption b{display:block;color:#F2DA9C;font-weight:800;font-size:18px}
+@media (max-width:700px){.deps{grid-template-columns:1fr;gap:12px}.deps figure{padding:22px 20px;gap:16px}.deps blockquote{font-size:17px}}
+/* foto colorida da abertura (dono, 2026-12-23) */
+.hero .foto{background-image:url("assets/bateria-abertura-cor.webp");background-position:center 45%;filter:brightness(.75)}
+.hero .luz{display:none}
+@media (min-width:701px){.hero .fade{background:linear-gradient(90deg,#0F0F0F 40%,rgba(15,15,15,.86) 52%,rgba(15,15,15,.6) 62%,rgba(15,15,15,.15) 78%,rgba(15,15,15,.2)),linear-gradient(0deg,#0F0F0F 2%,transparent 26%)}}
+
+
+/* celular */
+@media (max-width:700px){
+ .hero{min-height:0}
+ .hero .foto{width:100%;height:520px;bottom:auto;background-position:30% 0;filter:brightness(.62);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+ .hero .fade{background:linear-gradient(180deg,rgba(15,15,15,.45) 0%,rgba(15,15,15,.7) 35%,#0F0F0F 70%)}
+ .hero .luz{display:none}
+ .hero .in{padding-top:22px}
+ .top{font-size:9px;letter-spacing:2px}
+ .htext{padding:clamp(70px,14vh,150px) 0 40px}
+ .eyebrow{font-size:11px;letter-spacing:3px;margin-bottom:16px;gap:12px}
+ h1{font-size:clamp(25px,8vw,34px);line-height:1.1;letter-spacing:-.5px;margin-bottom:16px}
+ .sub{font-size:16px;margin-bottom:24px}
+ .btn{display:block;width:100%;padding:18px 20px;font-size:16px}
+ .sec{padding-top:60px;padding-bottom:54px}
+ h2{font-size:28px;margin-bottom:30px}
+ .lead,.autor p,.box-dourado p,.passos li{font-size:17px}
+ .produto{padding-top:20px;padding-bottom:50px}
+ .mock{height:auto;aspect-ratio:640/380}
+ .tela{padding:10px;border-radius:12px;top:4%}
+ .tela .barra{margin-bottom:8px}.tela .play{width:40px;height:40px}
+ .tela .tag{font-size:8px;letter-spacing:1px;left:8px;top:6px}
+ .livro{padding:12px 10px}.livro b{font-size:14px}.livro small{font-size:7px;letter-spacing:1px}.livro .pg{font-size:9px}
+ .strip{font-size:14px}
+ .checks label{font-size:16px;padding:16px 16px;gap:12px}
+ .cards,.recebe{grid-template-columns:1fr}
+ .card{padding:28px 24px}
+ .autor{grid-template-columns:1fr;gap:26px}
+ .foto-autor{max-width:280px;margin:0 auto}.foto-autor .selo{right:-14px;bottom:-18px;width:100px}.foto-autor .selo b{font-size:30px}
+ .autor h2{text-align:center}
+ .pricewrap{padding:60px 0 70px}
+ .pricewrap .foto2{background-image:url("assets/bateria-palco-pb-800.webp")}
+ .price{padding:38px 20px}.price h2{font-size:24px}
+ .por strong{font-size:54px}
+ .box-dourado{padding:34px 22px}
+ .faq summary{font-size:16px;padding:18px 48px 18px 18px}.faq summary:after{right:18px}
+ .faq details p{padding:0 18px 18px;font-size:16px}
+ .fim{padding:70px 0 80px}.fim p{font-size:26px}
+}
+@media (max-width:360px){.btn{font-size:15px;padding:17px 14px}.top{font-size:8px;letter-spacing:1.5px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+@media (max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr) 260px;gap:32px}h1{font-size:38px}}
+@media (max-width:700px){
+ .hgrid{display:block;padding:34px 0 26px}.htext{padding:0}.sec{padding-top:40px;padding-bottom:36px}h2{margin-bottom:22px}
+ .cards{gap:12px}.card{padding:18px 20px;display:grid;grid-template-columns:52px 1fr;column-gap:14px;align-items:center}.card .n{font-size:32px;margin:0;grid-row:1/3}.card h3{margin:0;font-size:19px}
+ .recebe{gap:12px}.recebe li{padding:18px 20px;font-size:16px}.recebe b{font-size:19px;margin-bottom:3px}.checks{gap:10px;margin-bottom:22px}.checks label{padding:13px 16px}h1{font-size:clamp(25px,7.6vw,32px)}
+ .sub{margin-bottom:16px}.hpreco{gap:12px;margin-bottom:16px;font-size:14px}.hpreco b{font-size:36px}.hnota{text-align:center;font-size:14px;margin-top:14px}
+ .hcapa{width:230px;margin:34px auto 0}
+ .nums{grid-template-columns:1fr;gap:8px}.palco{padding:44px 0}.pricewrap{padding:44px 0}.fim{padding:30px 0 60px}.palco .foto2{background-image:url("assets/bateria-palco-pb-800.webp")}
+ .musicas li{display:block;padding:15px 0}.musicas b{display:block;font-size:24px}.musicas span{text-align:left;font-size:15px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#967038"/><stop offset=".45" stop-color="#CEAA6C"/><stop offset=".75" stop-color="#F2DA9C"/><stop offset="1" stop-color="#CEAA6C"/></linearGradient>
+<symbol id="baq" viewBox="0 0 240 16"><ellipse cx="9" cy="8" rx="8.5" ry="6" fill="url(#gs)"/><path d="M14 6.4 L68 3 L232 3 Q239 8 232 13 L68 13 L14 9.6 Z" fill="url(#gs)"/><rect x="190" y="3" width="1.6" height="10" fill="#0F0F0F" opacity=".3"/></symbol>
+</defs></svg>
+<!-- 1 · abertura -->
+<header class="hero">
+ <div class="foto" aria-hidden="true"></div><div class="fade" aria-hidden="true"></div><div class="luz" aria-hidden="true"></div>
+ <div class="in wrap">
+  <div class="top"><span>MÉTODO PARA BATERIA WF</span><span>WILLER FERREIRA</span></div>
+  <div class="hgrid">
+   <div class="htext">
+    <p class="eyebrow"><svg width="72" height="5" aria-hidden="true"><use href="#baq"/></svg>Guia Prático do Baterista</p>
+    <h1>Você senta na bateria e trava? <span class="g">Comece pela base e estude na ordem certa</span></h1>
+    <p class="sub">E-book de 60 páginas com links para 20 vídeos. Você lê, toca no link e me vê tocando.</p>
+    <p class="hpreco"><b class="g">R$&nbsp;<span class="preco">14,90</span></b><span class="promo">preço de fim de ano até 31/12</span></p>
+    <a class="btn gb" href="https://pay.hotmart.com/S109138784O?checkoutMode=10">Quero o Guia por R$&nbsp;<span class="preco">14,90</span></a>
+    <p class="hnota">Você começa hoje, mesmo sem bateria em casa.</p>
+   </div>
+   <img class="hcapa" src="assets/capa-guia.webp" alt="Capa do e-book Guia Prático do Baterista: do zero ao palco, de Willer Ferreira" width="640" height="1000" fetchpriority="high">
+  </div>
+ </div>
+</header>
+<main>
+<!-- 2 · números -->
+<section class="nums wrap" aria-label="Números"><p>Mais de <b>1.000 alunos</b></p><p>Mais de <b>20 anos</b> de bateria</p><p>Baterista da <b>Marinha do Brasil</b></p></section>
+<!-- 3 · isso acontece com você? -->
+<section class="sec wrap"><div class="narrow">
+ <h2>Marque o que é a <span class="g">sua cara:</span></h2>
+ <ul class="checks">
+  <li><label><input type="checkbox"><span class="box" aria-hidden="true"></span><span>Sento na bateria e travo.</span></label></li>
+  <li><label><input type="checkbox"><span class="box" aria-hidden="true"></span><span>Minha mão esquerda é lenta e pesada.</span></label></li>
+  <li><label><input type="checkbox"><span class="box" aria-hidden="true"></span><span>Faço a virada e não volto no tempo.</span></label></li>
+  <li><label><input type="checkbox"><span class="box" aria-hidden="true"></span><span>Toco todas as músicas com a mesma levada.</span></label></li>
+  <li><label><input type="checkbox"><span class="box" aria-hidden="true"></span><span>Partitura parece japonês.</span></label></li>
+  <li><label><input type="checkbox"><span class="box" aria-hidden="true"></span><span>Vejo um monte de vídeo e não sei o que estudar.</span></label></li>
+ </ul>
+ <p class="fecho">Se marcou pelo menos uma, este Guia é para você.</p>
+</div></section>
+<!-- 4 · por que trava -->
+<section class="sec wrap"><div class="narrow">
+ <h2>Quem pula etapa, <span class="g">trava</span></h2>
+ <div class="lead muted centro">
+  <p>Você vê um vídeo de virada hoje, um de groove amanhã e tenta copiar tudo.</p>
+  <p>Só que ninguém disse o que vem primeiro. A virada sai correndo, o braço endurece, e você acha que não tem dom.</p>
+  <p class="forte">O que faltou foi ordem.</p>
+ </div>
+</div></section>
+<!-- 5 · como funciona -->
+<section class="sec wrap">
+ <h2>Um assunto <span class="g">de cada vez</span></h2>
+ <div class="cards">
+  <div class="card"><span class="n g">01</span><h3>Leia.</h3><p>Explicação curta, sem enrolação.</p></div>
+  <div class="card"><span class="n g">02</span><h3>Veja.</h3><p>Grooves e viradas com partitura.</p></div>
+  <div class="card"><span class="n g">03</span><h3>Toque.</h3><p>Abra o link, assista à aula no YouTube e toque junto.</p></div>
+ </div>
+</section>
+<!-- 6 · as músicas -->
+<section class="palco"><div class="foto2" aria-hidden="true"></div><div class="fade2" aria-hidden="true"></div>
+ <div class="wrap"><div class="narrow">
+ <h2>Toque o groove das músicas que fizeram você querer ser <span class="g">baterista</span></h2>
+ <p class="lead muted centro">O Guia tem uma aula em vídeo com o groove principal de cada um destes clássicos:</p>
+ <ul class="musicas">
+  <li><b>Can't Stop</b><span>Red Hot Chili Peppers</span></li>
+  <li><b>Back in Black</b><span>AC/DC</span></li>
+  <li><b>Rock and Roll</b><span>Led Zeppelin</span></li>
+  <li><b>Immigrant Song</b><span>Led Zeppelin</span></li>
+  <li><b>I Got You (I Feel Good)</b><span>James Brown</span></li>
+ </ul>
+ <p class="aviso">As aulas ensinam o groove principal, e não a música inteira.</p>
+ <p class="lead centro">E ainda <b>País Tropical</b>, na versão do Seu Jorge: você me vê tocando, com a partitura na tela.</p>
+ <div class="btn-row"><a class="btn gb" href="https://pay.hotmart.com/S109138784O?checkoutMode=10">Quero aprender esses grooves</a></div>
+ </div></div>
+</section>
+<!-- 7 · o que tem dentro -->
+<section class="sec wrap">
+ <h2>Tudo o que você <span class="g">vai estudar</span></h2>
+ <ul class="recebe">
+  <li><b>Coordenação</b>Faça o teste de coordenação motora, sem bateria, e entenda por que mãos e pés travam.</li>
+  <li><b>Grooves</b>Saia da mesmice, solte a mão esquerda e use o paradiddle na música.</li>
+  <li><b>Viradas</b>5 viradas de 1 tempo, para virar e voltar no tempo certo. E uma aula de 6/8.</li>
+  <li><b>Ritmos</b>Salsa, mambo, samba reggae, pisadinha e samba batucada.</li>
+  <li><b>Partitura</b>Saiba onde fica cada peça e leia sem medo.</li>
+  <li><b>Repertório</b>O groove principal das 5 músicas que você viu ali em cima.</li>
+  <li class="cajon"><b>Cajón</b>7 grooves com partitura, para a igreja, o barzinho ou a roda de violão.<em>Vejo pouco material de cajón feito para baterista. Por isso ele ganhou um capítulo inteiro.</em></li>
+ </ul>
+</section>
+<!-- 8 · quem ensina -->
+<section class="sec wrap"><div class="autor narrow">
+ <div class="foto-autor"><div class="fa-in"><img src="assets/willer-na-bateria.webp" alt="Willer Ferreira sentado na bateria, sorrindo, com as baquetas na mão" width="900" height="1600" loading="lazy"></div></div>
+ <div><h2>Quem vai <span class="g">te ensinar</span></h2><div class="muted">
+  <p>Eu sou o Willer Ferreira, baterista da Marinha do Brasil. Comecei a estudar bateria aos 10 anos e dou aula há mais de 20.</p>
+  <p>Já ensinei mais de 1.000 alunos. Vi muita gente quase desistir por falta de um caminho, e foi por isso que escrevi este Guia.</p>
+ </div></div>
+</div></section>
+<!-- 9 · depoimentos (autorizados, segundo o dono, 2026-12-23) -->
+<section class="sec wrap" id="depoimentos">
+ <h2>O que diz quem já usa <span class="g">o meu material</span></h2>
+ <div class="deps">
+  <figure><blockquote>"Que trabalho caprichado, hein! Me ajudou muito, me deu outra visão da bateria, abriu minha cabeça pra umas coisas que eu tava travado."</blockquote><figcaption><b>Jaime</b>Recebeu o Guia no grupo do Willer</figcaption></figure>
+  <figure><blockquote>"Muito agradado com o seu método e material, tem-me ajudado muito a desenvolver a minha técnica na bateria."</blockquote><figcaption><b>Sergio</b>Usa o método e o material do Willer</figcaption></figure>
+ </div>
+</section>
+<!-- 10 · preço e garantia -->
+<section class="pricewrap" id="preco"><div class="foto2" aria-hidden="true"></div><div class="fade2" aria-hidden="true"></div>
+ <div class="wrap"><div class="price">
+  <h2>Comece hoje por R$&nbsp;<span class="preco">14,90</span></h2>
+  <p class="lanche">Meus cursos ficam na faixa de R$&nbsp;49,90. No Guia, você começa por 7 assuntos, com 60 páginas e 20 vídeos.</p>
+  <p class="por"><strong class="g">R$&nbsp;<span class="preco">14,90</span></strong><span class="promo">até 31/12</span></p>
+  <p class="depois promo">A partir de 1º de janeiro, R$&nbsp;29,90.</p>
+  <a class="btn gb" href="https://pay.hotmart.com/S109138784O?checkoutMode=10">Quero garantir por R$&nbsp;<span class="preco">14,90</span></a>
+  <p class="gar"><b>7 dias de garantia.</b> Não gostou? Peça o reembolso pela Hotmart em até 7 dias e receba todo o seu dinheiro de volta.</p>
+ </div></div>
+</section>
+<!-- 11 · dúvidas -->
+<section class="sec wrap"><div class="narrow"><h2><span class="g">Dúvidas</span></h2><div class="faq">
+ <details><summary>Como eu recebo?</summary><p class="muted">A Hotmart envia o acesso para o seu e-mail depois que o pagamento é aprovado.</p></details>
+ <details><summary>Serve para quem está começando?</summary><p class="muted">Serve. O Guia começa pela coordenação e avança aos poucos.</p></details>
+ <details><summary>E se eu já toco?</summary><p class="muted">Vá direto para os grooves, os ritmos, o cajón e os grooves das músicas famosas.</p></details>
+ <details><summary>Preciso ter bateria?</summary><p class="muted">Para começar, não. Logo no início tem um teste de coordenação motora que você faz sem bateria, só com os movimentos do corpo. Depois a bateria entra nos grooves, nas viradas e nos ritmos. E tem um capítulo de cajón, para tocar mesmo sem bateria.</p></details>
+ <details><summary>O Guia ensina as músicas inteiras?</summary><p class="muted">Não. Ele ensina o groove principal de cada uma, que é a base para você tocar a música.</p></details>
+ <details><summary>Preciso saber partitura?</summary><p class="muted">Não. Tem um capítulo que ensina do começo.</p></details>
+ <details><summary>Como posso pagar?</summary><p class="muted">Cartão, Pix, boleto ou PayPal.</p></details>
+</div></div></section>
+<section class="fim"><div class="luz" aria-hidden="true"></div><div class="wrap">
+ <div class="narrow" style="max-width:480px"><a class="btn gb" href="https://pay.hotmart.com/S109138784O?checkoutMode=10">Quero começar agora</a></div>
+ <p class="assina">A base antes de tudo. · Willer Ferreira</p>
+</div></section>
+</main>
+<footer><div class="wrap">Método para Bateria WF · Willer Ferreira</div></footer>
+<script>
+/* o preço de fim de ano sai sozinho da página em 01/01/2027 (horário de Brasília). Na Hotmart, o dono muda na mão. */
+(function(){if(Date.now()>=Date.parse('2027-01-01T00:00:00-03:00')){document.documentElement.classList.add('semPromo');document.querySelectorAll('.preco').forEach(function(e){e.textContent='29,90'})}
+/* passa as UTMs para a Hotmart */
+var q=location.search.slice(1);if(q)document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){a.href+='&'+q})})();
+</script>
+</body>
+</html>
