@@ -208,6 +208,12 @@ p,li,.hnota{text-wrap:pretty}.hnota,.fecho,.centro p,p.centro{text-wrap:balance}
  .musicas li{display:block;padding:15px 0}.musicas b{display:block;font-size:24px}.musicas span{text-align:left;font-size:15px}
 }
 </style>
+<!-- Meta Pixel · COORDENAÇÃO -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1936413763468955');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1936413763468955&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -343,7 +349,9 @@ p,li,.hnota{text-wrap:pretty}.hnota,.fecho,.centro p,p.centro{text-wrap:balance}
 /* o preço de fim de ano sai sozinho da página em 01/01/2027 (horário de Brasília). Na Hotmart, o dono muda na mão. */
 (function(){if(Date.now()>=Date.parse('2027-01-01T00:00:00-03:00')){document.documentElement.classList.add('semPromo');document.querySelectorAll('.preco').forEach(function(e){e.textContent='29,90'})}
 /* passa as UTMs para a Hotmart */
-var q=location.search.slice(1);if(q)document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){a.href+='&'+q})})();
+var q=location.search.slice(1);if(q)document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){a.href+='&'+q})
+/* avisa o pixel do clique em comprar, com o preço do dia */
+var v=Date.now()>=Date.parse('2027-01-01T00:00:00-03:00')?29.90:14.90;document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('trackCustom','CliqueComprar',{value:v,currency:'BRL',content_name:'Guia Prático do Baterista'})})})})();
 </script>
 </body>
 </html>
