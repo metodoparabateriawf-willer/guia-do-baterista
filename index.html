@@ -207,6 +207,36 @@ p,li,.hnota{text-wrap:pretty}.hnota,.fecho,.centro p,p.centro{text-wrap:balance}
  .nums{grid-template-columns:1fr;gap:8px}.palco{padding:44px 0}.pricewrap{padding:44px 0}.fim{padding:30px 0 60px}.palco .foto2{background-image:url("assets/bateria-palco-pb-800.webp")}
  .musicas li{display:block;padding:15px 0}.musicas b{display:block;font-size:24px}.musicas span{text-align:left;font-size:15px}
 }
+.video{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid rgba(206,170,108,.45);box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 60px rgba(242,218,156,.08);background:#0F0F0F}
+.video video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#0F0F0F;cursor:pointer}
+.video .play2{all:unset;cursor:pointer;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(242,218,156,.45)}
+.video .play2:after{content:"";margin-left:6px;border-left:22px solid #0F0F0F;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.video .play2{background:linear-gradient(120deg,#967038,#CEAA6C 45%,#F2DA9C 70%,#CEAA6C)}
+.video.tocando .play2,.video:not(.tocando) .ctl .pau{display:none}
+.video .ctl{position:absolute;right:10px;bottom:16px;display:flex;gap:8px;transition:opacity .3s}
+.video .ctl button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;background:rgba(15,15,15,.62);display:flex;align-items:center;justify-content:center}
+.video .ctl svg{width:22px;height:22px;fill:none;stroke:#F2DA9C;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.video .ctl .off{display:none}.video.mudo .ctl .on{display:none}.video.mudo .ctl .off{display:inline}
+.video.parado .ctl{opacity:0;pointer-events:none}
+.video.parado .ctl:has(:focus-visible){opacity:1;pointer-events:auto}
+.video button:focus-visible{outline:2px solid #F2DA9C;outline-offset:3px}
+.video .barra{position:absolute;left:0;right:0;bottom:0;height:6px;background:rgba(255,255,255,.18);pointer-events:none}
+.video .barra i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#A97C3F,#F2DA9C)}
+.video:fullscreen{border:0;border-radius:0;width:100%;height:100%;aspect-ratio:auto}
+.vthumb{all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative}
+.vthumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;filter:brightness(.8)}
+.vthumb .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(242,218,156,.45)}
+.vthumb .play:after{content:"";margin-left:6px;border-left:22px solid #0F0F0F;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.vthumb:focus-visible{outline:2px solid #F2DA9C;outline-offset:4px}
+ .tela .barra{margin-bottom:8px}.tela .play{width:40px;height:40px}
+/* vídeo na abertura (dono, 2026-12-24) */
+.video>img{display:block;width:100%;height:100%;object-fit:cover}
+.hgrid{grid-template-columns:minmax(0,1fr) minmax(0,560px);grid-template-areas:"t v" "p v";gap:0 48px}
+.ht1{grid-area:t;align-self:end}.ht2{grid-area:p;align-self:start}.hvid{grid-area:v;align-self:center}
+.hgrid h1{font-size:42px}
+@media (max-width:1000px){.hgrid{display:block}.hvid{max-width:640px;margin:0 0 26px}}
+@media (max-width:700px){.hgrid h1{font-size:clamp(22px,6.6vw,30px);margin-bottom:14px}.hgrid{padding-top:22px}.hgrid .eyebrow{margin-bottom:10px}.hvid{margin:0 0 18px}.video{border-radius:14px}.video .play2,.vthumb .play{width:58px;height:58px}.vthumb .play:after,.video .play2:after{border-left-width:17px;border-top-width:10px;border-bottom-width:10px;margin-left:5px}.hgrid .eyebrow{letter-spacing:2px;white-space:nowrap}.hgrid .eyebrow svg{width:40px}}
+@media (max-width:360px){.hgrid{padding-top:12px}.hgrid .eyebrow{letter-spacing:1.2px}.hgrid .sub{font-size:14px;line-height:1.4;margin-bottom:10px}.hvid{margin-bottom:12px}.hgrid .hpreco{font-size:13px;margin-bottom:12px}.hgrid .hpreco b{font-size:32px}}
 </style>
 <!-- Meta Pixel · COORDENAÇÃO -->
 <script>
@@ -226,15 +256,22 @@ fbq('init','1936413763468955');fbq('track','PageView');
  <div class="in wrap">
   <div class="top"><span>MÉTODO PARA BATERIA WF</span><span>WILLER FERREIRA</span></div>
   <div class="hgrid">
-   <div class="htext">
+   <div class="ht1">
     <p class="eyebrow"><svg width="72" height="5" aria-hidden="true"><use href="#baq"/></svg>Guia Prático do Baterista</p>
     <h1>Você senta na bateria e trava? <span class="g">Comece pela base e estude na ordem certa</span></h1>
+   </div>
+   <div class="hvid"><div class="video" id="video">
+   <button type="button" class="vthumb" aria-label="Assistir ao vídeo do Guia Prático do Baterista">
+    <img src="assets/capa-video-guia.webp" alt="Willer Ferreira na bateria, ao lado da capa do Guia Prático do Baterista" width="1280" height="720" fetchpriority="high">
+    <span class="play gb"></span>
+   </button>
+  </div></div>
+   <div class="ht2">
     <p class="sub">E-book de 60 páginas com links para 20 vídeos. Você lê, toca no link e me vê tocando.</p>
     <p class="hpreco"><b class="g">R$&nbsp;<span class="preco">14,90</span></b><span class="promo">preço de fim de ano até 31/12</span></p>
     <a class="btn gb" href="https://pay.hotmart.com/S109138784O?checkoutMode=10">Quero o Guia por R$&nbsp;<span class="preco">14,90</span></a>
     <p class="hnota">Você começa hoje, mesmo sem bateria em casa.</p>
    </div>
-   <img class="hcapa" src="assets/capa-guia.webp" alt="Capa do e-book Guia Prático do Baterista: do zero ao palco, de Willer Ferreira" width="640" height="1000" fetchpriority="high">
   </div>
  </div>
 </header>
@@ -345,6 +382,38 @@ fbq('init','1936413763468955');fbq('track','PageView');
 </div></section>
 </main>
 <footer><div class="wrap">Método para Bateria WF · Willer Ferreira</div></footer>
+<script>
+/* player próprio: sem tempo na tela. A barra anda rápido no começo e devagar depois (RITMO menor que 1);
+   com RITMO = 1 ela mostra o andamento real. Ela sempre chega ao fim junto com o vídeo. */
+document.querySelector('.vthumb').addEventListener('click',function(){
+ var RITMO=.55,v=document.getElementById('video'),some;
+ v.innerHTML='<video src="assets/video-guia.mp4" poster="assets/capa-video-guia.webp" playsinline disablepictureinpicture></video>'+
+  '<button type="button" class="play2 gb" aria-label="Tocar o vídeo"></button>'+
+  '<div class="ctl"><button type="button" class="pau" aria-label="Pausar ou continuar o vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>'+
+  '<button type="button" class="som" aria-label="Ligar ou desligar o som"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M17 9a4 4 0 0 1 0 6"/><path class="off" d="M17 10l4 4M21 10l-4 4"/></svg></button>'+
+  '<button type="button" class="tela" aria-label="Abrir ou fechar a tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>'+
+  '<div class="barra" aria-hidden="true"><i></i></div>';
+ var p=v.querySelector('video'),b=v.querySelector('.barra i'),tela=v.querySelector('.tela');
+ function toca(){var t=p.play();if(t)t.catch(function(){})}
+ function alterna(){if(p.paused)toca();else p.pause()}
+ function mostra(){v.classList.remove('parado');clearTimeout(some);if(!p.paused)some=setTimeout(function(){v.classList.add('parado')},2500)}
+ function anda(){if(p.duration)b.style.transform='scaleX('+Math.pow(p.currentTime/p.duration,RITMO)+')';if(!p.paused)requestAnimationFrame(anda)}
+ p.addEventListener('play',function(){v.classList.add('tocando');mostra();anda()});
+ p.addEventListener('pause',function(){v.classList.remove('tocando');mostra()});
+ p.addEventListener('ended',function(){b.style.transform='scaleX(1)'});
+ p.addEventListener('volumechange',function(){v.classList.toggle('mudo',p.muted)});
+ p.addEventListener('contextmenu',function(e){e.preventDefault()});
+ p.addEventListener('click',alterna);
+ v.addEventListener('pointermove',mostra);v.addEventListener('pointerdown',mostra);
+ v.querySelector('.play2').addEventListener('click',toca);
+ v.querySelector('.pau').addEventListener('click',alterna);
+ v.querySelector('.som').addEventListener('click',function(){p.muted=!p.muted});
+ /* no iPhone a tela cheia abre o player da Apple, que mostra o tempo: lá o botão não aparece */
+ if(v.requestFullscreen)tela.addEventListener('click',function(){if(document.fullscreenElement)document.exitFullscreen();else v.requestFullscreen()});
+ else tela.remove();
+ toca();v.querySelector('.pau').focus({preventScroll:true});
+});
+</script>
 <script>
 /* o preço de fim de ano sai sozinho da página em 01/01/2027 (horário de Brasília). Na Hotmart, o dono muda na mão. */
 (function(){if(Date.now()>=Date.parse('2027-01-01T00:00:00-03:00')){document.documentElement.classList.add('semPromo');document.querySelectorAll('.preco').forEach(function(e){e.textContent='29,90'})}
